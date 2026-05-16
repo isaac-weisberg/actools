@@ -3862,6 +3862,9 @@ Content Manager [url="/Pages/About/License.xaml|_top"]License[/url].</value>
   <data name="Online_Sorting_ConnectedDrivers" xml:space="preserve">
     <value>Connected drivers</value>
   </data>
+  <data name="Online_Sorting_FilteredConnectedDrivers" xml:space="preserve">
+    <value>Filtered connected drivers</value>
+  </data>
   <data name="Drive_DoNotRecordGhostCar" xml:space="preserve">
     <value>Do not record ghost car</value>
   </data>
